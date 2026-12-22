@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100" role="img" aria-labelledby="title">
+  <title id="title">cnclab — stepper motors</title>
+  <text x="20" y="65" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="52" fill="#1a1a2e">cnc</text>
+  <g transform="translate(155 42)" fill="none" stroke="#e94560" stroke-width="3" stroke-linecap="round">
+    <circle cx="0" cy="0" r="20"/>
+    <circle cx="0" cy="0" r="6" fill="#e94560" stroke="none"/>
+    <path d="M0-20V-10M0 20V10M-20 0H-10M20 0H10"/>
+  </g>
+  <text x="185" y="65" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="52" fill="#1a1a2e">lab</text>
+  <circle cx="365" cy="60" r="5" fill="#e94560"/>
+</svg>
